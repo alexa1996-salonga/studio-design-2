@@ -584,14 +584,17 @@ main.about-main h2, main.about-main h3, main.about-main p, main.about-main img{
     margin: 1.5rem 0 0.5rem 0;
 }
 
+<<<<<<< HEAD
 .intro-image img.img-vertical {
   display: none;
 }
 
 div.operating-hours-image img.img-vertical {
         display:none;
-    }
+}
 
+=======
+>>>>>>> b7df5289b78a58e18594c73296c78410683b394b
 section.operating-hours-container {
     padding: 1.5rem 2rem; 
 }
@@ -723,7 +726,7 @@ img.img-horizontal {
         padding: 2rem 3.5rem;
     }
 
-    /* Image Swaps */
+    /* Image Swaps
 
     .intro-image img.img-vertical,
     div.operating-hours-image img.img-vertical {
@@ -733,7 +736,7 @@ img.img-horizontal {
     .intro-image img.img-horizontal,
     div.operating-hours-image img.img-horizontal {
         display: none;
-    }
+    } */
 
     /* History */
 
