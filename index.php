@@ -23,11 +23,11 @@
 
 <main>
   <section class="intro-section">
-    <div class="intro-image">
-      <img src="./temp/intro-skywalk.webp" alt="Outside view of Calgary's +15 Skywalk bridge at Stephen Avenue" width="3024" height="4032" class="img-vertical">
+    <picture class="intro-image">
+          <source media="(min-width: 970px)" srcset="./temp/intro-skywalk.webp" alt="Outside view of Calgary's +15 Skywalk bridge at Stephen Avenue" width="3024" height="4032">
 
-      <img src="./temp/intro-skywalk_horizontal.webp" alt="Outside view of Calgary's +15 Skywalk bridge at Stephen Avenue" width="3024" height="2048" class="img-horizontal">
-    </div>
+          <img src="./temp/intro-skywalk_horizontal.webp" alt="Outside view of Calgary's +15 Skywalk bridge at Stephen Avenue" width="3024" height="2048">
+        </picture>
 
     <div class="intro-text">
     <h1>Calgary's +15 Skywalk</h1>
@@ -86,10 +86,10 @@
 <!--Operating Hours-->
   <div class="operating-hours-wrapper">
     <section class="operating-hours-container">
-      <div class="operating-hours-image">
-        <img src="./temp/operating-hours.webp" alt="Plus 15 Network Hours" width="3024" height="4032" class="img-vertical">
-        <img src="./temp/operating-hours_horizontal.webp" alt="Plus 15 Network Hours" width="3024" height="2010" class="img-horizontal">
-      </div>
+      <picture class="operating-hours-image">
+          <source media="(min-width: 970px)" srcset="./temp/operating-hours.webp" alt="Plus 15 Network Hours" wwidth="3024" height="4032">
+          <img src="./temp/operating-hours_horizontal.webp" alt="Plus 15 Network Hours" width="3024" height="2010">
+        </picture>
 
       <div class="operating-hours-text">
         <h2 class="head2-marg">Plus 15 Network Hours</h2>
