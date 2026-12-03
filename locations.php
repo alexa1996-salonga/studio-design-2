@@ -32,8 +32,8 @@
         <h2>Plus 15 Network Hours</h2>
         <p class="subtitle">Plan your visit through Calgary's indoor walkway</p>
         <ul>
-          <li><strong>Weekdays:</strong> 6 AM – 9 PM</li>
-          <li><strong>Weekends & Statutory Holidays:</strong> 9 AM – 7 PM</li>
+          <li><bold>Weekdays:</bold> 6 AM – 9 PM</li>
+          <li><bold>Weekends & Statutory Holidays:</bold> 9 AM – 7 PM</li>
           <li>Access to the Plus 15 Network will be closed on <br> December 25 (Christmas Day).</li>
         </ul>
         <p><b>Note: These operating hours are subject to change and some bridges may have shorter hours or close on weekends and statutory holidays.</b><br><br>
