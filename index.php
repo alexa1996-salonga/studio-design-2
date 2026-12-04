@@ -75,7 +75,7 @@
 <!--Quote that changes every refresh-->
 <section class="quote-banner">
   <div class="banner-icon">
-      <img src="./temp/quote-icon.svg" alt="Outside view of Calgary's +15 Skywalk bridge at Stephen Avenue">
+      <img src="./temp/quote-icon.png" alt="Outside view of Calgary's +15 Skywalk bridge at Stephen Avenue">
   </div>
 
   <blockquote class="quote-text">
